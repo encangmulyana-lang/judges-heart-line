@@ -13,6 +13,7 @@ import { dirname } from "node:path";
 // It is written with no trailing newline, so entry.txt holds the
 // line alone and nothing else.
 // Verified locally: two runs write byte-identical output.
+// Rebuilt in a fresh session for the pre-submit window check.
 const LINE = "After ten thousand entries, the judge stopped scrolling at this line — not because it was the funniest, but because it was the first one that felt written just for her.";
 
 const OUTPUT_PATH = "/output/entry.txt";
